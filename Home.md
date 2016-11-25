@@ -1,0 +1,2 @@
+Welcome to the c-sharp wiki!
+Ejercicio 5 del siguiente problema: Hacer un programa creando una función que: 1. Pida cantidad de libros a pagar 2. El costo de cada libro es de $80 3. Si son más de 10 libros se hace un descuento del 10% sobre el pago total. 4. Imprimir pago total
